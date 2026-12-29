@@ -13,6 +13,17 @@
   &nbsp; · &nbsp; <a href="#build-from-source">Build from source</a>
 </p>
 
+## Project files
+
+<pre>DSA-PBL-MINESWEEPER-/
+├── <a href="./raylib/">raylib/</a>           Library, header and raylib license
+├── <a href="./LICENSE">LICENSE</a>           Project license
+├── <a href="./Minesweeper.exe">Minesweeper.exe</a>   Windows game
+├── <a href="./build.bat">build.bat</a>         Windows build script
+├── <a href="./minesweeper.c">minesweeper.c</a>     Game logic, graphics and sound
+├── <a href="./README.md">README.md</a>         Project guide
+└── <a href="./gameplay.png">gameplay.png</a>      Screenshot for the puzzle below</pre>
+
 ![A 7 × 7 Minesweeper board with 10 mines, a smiley restart button and a pixel-art mountain lake](gameplay.png)
 
 ## Solve the board
